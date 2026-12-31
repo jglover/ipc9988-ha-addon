@@ -1,0 +1,37 @@
+name: Swann / RaySharp camera lights & siren
+version: "1.0.0"
+slug: ipc9988_agent
+description: Control the spotlight and siren on Swann NHD-865 and similar RaySharp cameras from Home Assistant, with no NVR or Swann app.
+url: https://github.com/jglover/ipc9988-ha-addon
+arch:
+  - aarch64
+  - amd64
+  - armv7
+startup: application
+boot: auto
+host_network: true
+init: false
+options:
+  mqtt_host: core-mosquitto
+  mqtt_port: 1883
+  mqtt_user: ""
+  mqtt_pass: ""
+  cam_user: admin
+  cam_pass: your-camera-password
+  brightness: 80
+  cameras:
+    - name: front_door
+      ip: 192.168.30.150
+    - name: driveway
+      ip: 192.168.30.151
+schema:
+  mqtt_host: str
+  mqtt_port: port
+  mqtt_user: str?
+  mqtt_pass: password?
+  cam_user: str
+  cam_pass: password
+  brightness: int(1,100)
+  cameras:
+    - name: str
+      ip: str
