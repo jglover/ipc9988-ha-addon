@@ -4,7 +4,7 @@ FROM ghcr.io/home-assistant/base:latest
 # so the base image is pinned explicitly above.
 
 RUN apk add --no-cache python3 py3-pip \
-    && pip3 install --no-cache-dir --break-system-packages "ipc9988[mqtt]==1.0.0"
+    && pip3 install --no-cache-dir --break-system-packages "ipc9988[mqtt]==1.1.0"
 
 COPY run.sh agent.py /
 RUN chmod a+x /run.sh
