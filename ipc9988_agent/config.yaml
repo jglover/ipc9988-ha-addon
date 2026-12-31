@@ -1,5 +1,5 @@
 name: Swann / RaySharp camera lights & siren
-version: "1.0.0"
+version: "1.1.0"
 slug: ipc9988_agent
 description: Control the spotlight and siren on Swann NHD-865 and similar RaySharp cameras from Home Assistant, with no NVR or Swann app.
 url: https://github.com/jglover/ipc9988-ha-addon
